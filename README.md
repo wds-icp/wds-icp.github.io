@@ -14,7 +14,7 @@ The website of the Web Developers Society (WDS) at Islamia College Peshawar. Mem
 
 ## Tools
 
-- [Astro](https://astro.build): builds plain HTML pages; page text is written in Markdown.
+- [React](https://react.dev) with [Next.js](https://nextjs.org) in static export mode: every page is built to plain HTML; page text is written in Markdown.
 - GitHub Pages: free hosting at https://wds-icp.github.io once the site is built.
 - Figma for the design (free education plan).
 
