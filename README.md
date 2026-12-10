@@ -6,9 +6,9 @@ The website of the Web Developers Society (WDS) at Islamia College Peshawar. Mem
 
 ## How the work is organised
 
-- **Tasks** are the [issues](../../issues). Each has a role label (`role: design`, `role: content`, `role: frontend`, `role: testing`, `role: docs`, `role: leads`) and a milestone.
+- **Tasks** are the [issues](https://github.com/wds-icp/wds-icp.github.io/issues). Each has a role label (`role: design`, `role: content`, `role: frontend`, `role: testing`, `role: docs`, `role: leads`) and a milestone.
 - **Milestones** are the phases, in order: 1. Plan, 2. Logo and brand, 3. Content, 4. Design, 5. Build, 6. Test and launch.
-- **New here?** Start with an issue labelled [`good first issue`](../../issues?q=is%3Aopen+label%3A%22good+first+issue%22).
+- **New here?** Start with an issue labelled [`good first issue`](https://github.com/wds-icp/wds-icp.github.io/issues?q=is%3Aopen+label%3A%22good+first+issue%22).
 - **To take a task**, comment "I'll take this" on the issue. A lead assigns you.
 - Each issue says which tasks must be finished first ("Needs first").
 
